@@ -13,3 +13,5 @@ esp32cam_upload/config.h
 __pycache__/
 .netlify/
 .claude/
+# 이 PC 에서만 쓰는 배포 도구
+안내페이지_배포하기.bat
