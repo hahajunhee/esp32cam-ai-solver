@@ -1,0 +1,15 @@
+# 개인 정보와 비밀 값
+photos/
+usage.json
+problems.json
+compare.json
+token.txt
+esp32cam_upload/token.h
+esp32cam_upload/config.h
+*.tmp
+.env
+# 실행하며 생기는 것
+.venv/
+__pycache__/
+.netlify/
+.claude/
